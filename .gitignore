@@ -1,0 +1,18 @@
+# Build artifacts
+**/obj/
+*.elf
+*.hex
+*.lst
+*.map
+*.o
+*.d
+*.bin
+
+# IDE/Debugger specific
+.mrs/
+.settings/
+*.launch
+
+# OS specific
+.DS_Store
+Thumbs.db
